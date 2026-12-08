@@ -1,0 +1,5 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "composite": false, "noEmit": true, "types": ["node", "vite/client"], "exactOptionalPropertyTypes": false },
+  "include": ["../tests/**/*.ts", "../scripts/**/*.ts", "../preview/server.ts", "../preview/devvit-stub.ts", "../preview/vite.config.ts"]
+}

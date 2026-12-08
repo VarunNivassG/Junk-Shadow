@@ -1,0 +1,7 @@
+node_modules
+dist
+preview/dist
+preview/out
+tests/ui/artifacts
+.env
+.DS_Store
